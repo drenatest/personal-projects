@@ -17,7 +17,7 @@ I’m Constantine Gavriliuk. This is my collection of technical notes, prototype
 
 | Project | Technical focus | Stage |
 | --- | --- | --- |
-| [PLAYTHING](plaything.md) | Instrument controls, audio rendering and preset regression tests for RHYTHM-08 | Plug-ins in development |
+| [PLAYTHING](plaything.md) | 12 Mac plug-ins, including the PLAYTHING synth and RHYTHM-17 drum machine, plus [Plaything Central](plaything.md#plaything-central) for installs and updates | [Studio preview](https://plaything-studio.dramaglobale202384.chatgpt.site/) |
 | [AudioSwap](audioswap.md) | Editing a video's soundtrack while keeping selected original audio | macOS prototype |
 | [Multipast](multipast.md) | Retrieving and reusing previously copied content across applications | macOS prototype |
 
